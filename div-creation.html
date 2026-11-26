@@ -1,0 +1,54 @@
+\<!DOCTYPE html>
+
+\<html>
+\<head>
+&#x20;   \<title>Div Creation\</title>
+
+```
+<style>
+    #container {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .created-div {
+        background-color: lightblue;
+        border: 2px solid rgb(255, 0, 208);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 5px;
+    }
+</style>
+```
+
+\</head>
+
+\<body>
+
+```
+<div id="container"></div>
+
+<script>
+    function createDiv(width, height, text) {
+        let newDiv = document.createElement("div");
+
+        newDiv.style.width = width + "px";
+        newDiv.style.height = height + "px";
+
+        newDiv.textContent = text;
+
+        newDiv.className = "created-div";
+
+        document.getElementById("container").appendChild(newDiv);
+    }
+
+    createDiv(150, 100, "First Div");
+    createDiv(200, 120, "Second Div");
+    createDiv(120, 80, "Third Div");
+</script>
+```
+
+\</body>
+\</html>
